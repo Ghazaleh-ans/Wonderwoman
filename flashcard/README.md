@@ -14,7 +14,6 @@ It works for any language you are learning, and you choose which language goes o
 - Words come with the grammar you need to memorise, such as articles, plurals, verb forms and cases.
 - Spelling mistakes in the source are corrected and reported. Unreadable words are listed for you to check, not guessed.
 - Identical entries are merged. Similar ones are kept separate and flagged for review.
-- Cards are tagged by lesson, word type and direction, so you can study one group at a time.
 
 ## Installation
 
