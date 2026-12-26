@@ -7,3 +7,4 @@ A collection of [Claude skills](https://support.claude.com/en/articles/12512176-
 | Skill | What it does |
 |---|---|
 | [Vocabulary Flashcard](flashcard/README.md) | Turns a vocabulary list into an Anki deck |
+| [PR Description](pr-description/README.md) | Writes a short pull request title and description for your current branch |
